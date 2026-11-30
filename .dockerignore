@@ -1,0 +1,13 @@
+.git
+.gitignore
+.idea
+*.md
+.mvn
+mvnw
+mvnw.cmd
+.env
+SONAR_TOKEN
+target/*.jar.original
+target/site
+target/test-classes
+target/classes
